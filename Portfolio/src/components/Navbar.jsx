@@ -1,3 +1,4 @@
+import Button from "./Button"
 
 const Navbar = () => {
   return (
@@ -13,7 +14,7 @@ const Navbar = () => {
             </ul>
         </nav>
         {/* button  */}
-        <button className="cta-button">Get Started</button>
+        <Button text="Get Started"/>
     </header>
   )
 }
